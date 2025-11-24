@@ -1,0 +1,7 @@
+{
+  "name": "CountryApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
